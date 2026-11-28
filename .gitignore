@@ -1,0 +1,16 @@
+AGENTS.md
+CLAUDE.md
+.venv/
+target/
+dist/
+build/
+*.egg-info/
+*.so
+*.pyd
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+Cargo.lock

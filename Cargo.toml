@@ -1,0 +1,18 @@
+[package]
+name = "pisodate"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Fast drop-in replacement for isodate in Python"
+
+[lib]
+name = "_pisodate"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.28", features = ["abi3-py39", "extension-module"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
